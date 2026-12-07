@@ -14,9 +14,12 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+      - uses: android-actions/setup-android@v3
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+      - name: Accept Android licenses
+        run: yes | flutter doctor --android-licenses || true
       - run: pip install flet==0.25.2
       - run: flet build apk -v
       - uses: actions/upload-artifact@v4
