@@ -1,0 +1,9 @@
+[project]
+name = "chatcall"
+version = "1.0.0"
+description = "ChatCall"
+dependencies = ["flet==0.25.2"]
+
+[tool.flet]
+org = "com.chatcall"
+product = "ChatCall"
